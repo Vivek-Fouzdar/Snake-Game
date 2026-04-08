@@ -81,6 +81,7 @@ Unlike basic implementations, this version avoids full-screen flickering and upd
 4. snake.exe
 
 ---
+##
 🚀Future Enhancements
  🎨 Colored snake and UI
  🔊 Sound effects
